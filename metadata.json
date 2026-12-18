@@ -1,0 +1,6 @@
+{
+  "name": "آیرون‌لاگ | IronLog",
+  "description": "اپلیکیشن هوشمند و آفلاین‌پسند مدیریت تمرینات بدنسازی، برنامه‌ریزی، ثبت ست‌ها، نوت Apple Notes و تحلیل پیشرفت",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
